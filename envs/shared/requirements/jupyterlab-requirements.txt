@@ -1,0 +1,7 @@
+rdkit
+scipy
+numpy
+openbabel
+ase
+jupyterlab
+mccoygroup-psience
